@@ -7,6 +7,10 @@ and per-release binaries and notes are published from git tags by GoReleaser.
 
 ## [Unreleased]
 
+### Changed
+
+- Mutation testing runs with gomagi instead of gremlins and mutates every package on every pull request that touches Go code.
+
 ## [0.6.5] - 2026-11-19
 
 ### Changed
