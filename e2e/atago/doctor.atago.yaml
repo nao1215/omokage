@@ -31,15 +31,15 @@ scenarios:
   - name: a thin corpus rates weak and names what to fix with an action
     steps:
       - fixture:
-          file: weak/a.md
+          path: weak/a.md
           content: |
             A short note.
       - fixture:
-          file: weak/b.md
+          path: weak/b.md
           content: |
             Another short note.
       - fixture:
-          file: weak/c.md
+          path: weak/c.md
           content: |
             One more short note.
       - run:
@@ -57,15 +57,15 @@ scenarios:
   - name: the JSON report carries the reliability and findings as data
     steps:
       - fixture:
-          file: weak/a.md
+          path: weak/a.md
           content: |
             A short note.
       - fixture:
-          file: weak/b.md
+          path: weak/b.md
           content: |
             Another short note.
       - fixture:
-          file: weak/c.md
+          path: weak/c.md
           content: |
             One more short note.
       - run:
@@ -103,11 +103,11 @@ scenarios:
   - name: "a thin Japanese corpus rates weak and suggests what to do"
     steps:
       - fixture:
-          file: thin/a.md
+          path: thin/a.md
           content: |
             今日は晴れ。散歩した。
       - fixture:
-          file: thin/b.md
+          path: thin/b.md
           content: |
             本を読んだ。良かった。
       - run:
@@ -165,11 +165,11 @@ scenarios:
   - name: "train on a thin corpus reports weak reliability and points at doctor"
     steps:
       - fixture:
-          file: thin/a.md
+          path: thin/a.md
           content: |
             今日は晴れ。散歩した。
       - fixture:
-          file: thin/b.md
+          path: thin/b.md
           content: |
             本を読んだ。良かった。
       - run:

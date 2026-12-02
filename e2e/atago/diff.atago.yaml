@@ -85,10 +85,10 @@ scenarios:
   - name: "two empty files are diffed without crashing"
     steps:
       - fixture:
-          file: a.md
+          path: a.md
           content: ""
       - fixture:
-          file: b.md
+          path: b.md
           content: ""
       - run:
           command: omokage diff a.md b.md

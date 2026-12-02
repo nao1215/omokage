@@ -17,11 +17,11 @@ scenarios:
   - name: "show --format json reports the bridged term group"
     steps:
       - fixture:
-          file: terms/a.md
+          path: terms/a.md
           content: |
             データベース（DB）を使う。DB は速い。DB を使う。DB が良い。
       - fixture:
-          file: terms/b.md
+          path: terms/b.md
           content: |
             DB を使う。DB が好き。DB を選ぶ。データベースも使う。
       - run:
@@ -47,11 +47,11 @@ scenarios:
   - name: "show text output stays a short provenance summary without a term dump"
     steps:
       - fixture:
-          file: terms/a.md
+          path: terms/a.md
           content: |
             データベース（DB）を使う。DB は速い。DB を使う。DB が良い。
       - fixture:
-          file: terms/b.md
+          path: terms/b.md
           content: |
             DB を使う。DB が好き。DB を選ぶ。データベースも使う。
       - run:
@@ -75,11 +75,11 @@ scenarios:
   - name: "check --format json flags a non-preferred surface as a term warning"
     steps:
       - fixture:
-          file: terms/a.md
+          path: terms/a.md
           content: |
             データベース（DB）を使う。DB は速い。DB を使う。DB が良い。
       - fixture:
-          file: terms/b.md
+          path: terms/b.md
           content: |
             DB を使う。DB が好き。DB を選ぶ。データベースも使う。
       - run:
@@ -91,7 +91,7 @@ scenarios:
       - assert:
           exit_code: 0
       - fixture:
-          file: draft.md
+          path: draft.md
           content: |
             ＤＢ を整備する。データベースを設計する。
       - run:
@@ -109,11 +109,11 @@ scenarios:
   - name: "check --format json does not warn when the draft uses the preferred surface"
     steps:
       - fixture:
-          file: terms/a.md
+          path: terms/a.md
           content: |
             データベース（DB）を使う。DB は速い。DB を使う。DB が良い。
       - fixture:
-          file: terms/b.md
+          path: terms/b.md
           content: |
             DB を使う。DB が好き。DB を選ぶ。データベースも使う。
       - run:
@@ -125,7 +125,7 @@ scenarios:
       - assert:
           exit_code: 0
       - fixture:
-          file: clean.md
+          path: clean.md
           content: |
             DB を整備する。DB を設計する。
       - run:
@@ -138,11 +138,11 @@ scenarios:
   - name: "plain check output and exit code are unchanged by the term layer"
     steps:
       - fixture:
-          file: terms/a.md
+          path: terms/a.md
           content: |
             データベース（DB）を使う。DB は速い。DB を使う。DB が良い。
       - fixture:
-          file: terms/b.md
+          path: terms/b.md
           content: |
             DB を使う。DB が好き。DB を選ぶ。データベースも使う。
       - run:
@@ -154,7 +154,7 @@ scenarios:
       - assert:
           exit_code: 0
       - fixture:
-          file: draft.md
+          path: draft.md
           content: |
             ＤＢ を整備する。
       - run:
@@ -173,7 +173,7 @@ scenarios:
   - name: "check --explain never reports a diagram, HTML, or front matter as a drifting paragraph"
     steps:
       - fixture:
-          file: mixed.md
+          path: mixed.md
           content: |
             ---
             title: テスト記事
@@ -221,7 +221,7 @@ scenarios:
   - name: "check --format json does not leak a link URL into the report"
     steps:
       - fixture:
-          file: mixed.md
+          path: mixed.md
           content: |
             ---
             title: テスト記事
@@ -267,7 +267,7 @@ scenarios:
   - name: "drift is localized to prose paragraphs, not headings, bullets, or tables"
     steps:
       - fixture:
-          file: draft.md
+          path: draft.md
           content: |
             # 見出しだけの段落
       

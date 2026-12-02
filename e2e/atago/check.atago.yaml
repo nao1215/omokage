@@ -620,7 +620,7 @@ scenarios:
   - name: "an empty target file is checked without crashing"
     steps:
       - fixture:
-          file: empty.md
+          path: empty.md
           content: ""
       - run:
           command: omokage init
