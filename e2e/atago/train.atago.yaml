@@ -92,10 +92,10 @@ scenarios:
       os: windows
     steps:
       - fixture:
-          file: ja/keep.md
+          path: ja/keep.md
           from: "${env:OMOKAGE_TESTDATA}/ja/keep.md"
       - fixture:
-          file: ja/alias.md
+          path: ja/alias.md
           symlink: keep.md
       - run:
           command: omokage init
@@ -137,7 +137,7 @@ scenarios:
   - name: "a directly passed unsupported file is rejected"
     steps:
       - fixture:
-          file: notes.pdf
+          path: notes.pdf
           content: |
             not text
       - run:
@@ -173,10 +173,10 @@ scenarios:
   - name: "a corpus of only empty files is rejected"
     steps:
       - fixture:
-          file: blank/a.md
+          path: blank/a.md
           content: ""
       - fixture:
-          file: blank/b.md
+          path: blank/b.md
           content: ""
       - run:
           command: omokage init
@@ -194,7 +194,7 @@ scenarios:
   - name: "an author name containing a path separator is rejected"
     steps:
       - fixture:
-          file: proj/.keep
+          path: proj/.keep
           content: ""
       - run:
           command: omokage init
@@ -220,14 +220,14 @@ scenarios:
   - name: "trains only from supported extensions in a mixed directory"
     steps:
       - fixture:
-          file: mixed/a.md
+          path: mixed/a.md
           from: "${env:OMOKAGE_TESTDATA}/ja/posts/coffee.md"
       - fixture:
-          file: mixed/b.json
+          path: mixed/b.json
           content: |
             {"not":"prose"}
       - fixture:
-          file: mixed/c.txt
+          path: mixed/c.txt
           content: |
             Just a short line of plain text here.
       - run:

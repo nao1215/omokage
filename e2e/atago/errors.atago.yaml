@@ -81,7 +81,7 @@ scenarios:
   - name: "diff of two empty documents says there is nothing to measure"
     steps:
       - fixture:
-          file: empty.md
+          path: empty.md
           content: ""
       - run:
           command: omokage diff empty.md empty.md
@@ -218,7 +218,7 @@ scenarios:
   - name: "input: an unsupported extension is refused with the allowed set"
     steps:
       - fixture:
-          file: notes.rtf
+          path: notes.rtf
           content: |
             not markdown
       - run:
@@ -235,7 +235,7 @@ scenarios:
   - name: "input: an empty corpus directory trains nothing and says so"
     steps:
       - fixture:
-          file: empty/.keep
+          path: empty/.keep
           content: ""
       - run:
           command: omokage init
