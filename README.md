@@ -39,6 +39,16 @@ On Arch Linux, [`omokage-bin`](https://aur.archlinux.org/packages/omokage-bin) i
 yay -S omokage-bin   # or: paru -S omokage-bin
 ```
 
+On Windows, [Scoop](https://scoop.sh) installs the release binary from the [nao1215 bucket](https://github.com/nao1215/scoop-bucket):
+
+```shell
+scoop bucket add nao1215 https://github.com/nao1215/scoop-bucket
+```
+
+```shell
+scoop install omokage
+```
+
 Runs on Windows, macOS, and Linux. Building from source needs Go 1.26.6 or later.
 
 ## Quick start
