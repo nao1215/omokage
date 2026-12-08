@@ -64,7 +64,7 @@ func run(ctx context.Context, args []string) error {
 	if _, err := exec.LookPath("atago"); err != nil {
 		return &exitError{code: 127, err: fmt.Errorf(
 			"atago is not installed. Install it from https://github.com/nao1215/atago\n"+
-				"e2e: e.g. 'go install github.com/nao1215/atago@v0.31.0' (CI uses nao1215/setup-atago): %w", err)}
+				"e2e: e.g. 'go install github.com/nao1215/atago@latest' (CI uses nao1215/setup-atago): %w", err)}
 	}
 
 	sandbox, err := os.MkdirTemp("", "omokage-e2e-")
